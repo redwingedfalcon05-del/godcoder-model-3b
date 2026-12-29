@@ -27,7 +27,7 @@ The **3B tier** of godcoder: the public `qwen2.5:3b` base with the godcoder iden
 **1. Published on Ollama — one command (recommended):**
 
 ```bash
-ollama run redwingedfalcon05-del/godcoder-3b
+ollama run redwingedfalcon05/godcoder-3b
 ```
 
 **2. Build it yourself from this repo:**

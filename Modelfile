@@ -1,6 +1,6 @@
 # godcoder 3B — built from the public Ollama registry (no manual model file).
 # Build:  ./download.sh     (or: ollama pull qwen2.5:3b && ollama create godcoder-3b -f Modelfile)
-# Published:  ollama run redwingedfalcon05-del/godcoder-3b
+# Published:  ollama run redwingedfalcon05/godcoder-3b
 FROM qwen2.5:3b
 
 PARAMETER temperature 0.7
